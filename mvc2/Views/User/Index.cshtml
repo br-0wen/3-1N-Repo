@@ -1,0 +1,20 @@
+﻿@model List<mvc2.Models.User>
+
+<div>
+	<h2>ID</h2>
+	@{
+		foreach (var user in Model)
+		{
+			<p>@user.ID</p>
+		}
+	}
+	<h2>Name</h2>
+	@{
+		foreach (var user in Model)
+		{
+			<p>@user.Name</p>
+		}
+	}
+
+</div>
+@Html.ActionLink("Register New User", "Register", "User");

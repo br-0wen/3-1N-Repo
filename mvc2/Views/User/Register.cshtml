@@ -1,0 +1,17 @@
+﻿@model mvc2.Models.User
+
+@using (Html.BeginForm("Save", "User", FormMethod.Post))
+{
+	<div>
+		@Html.LabelFor(x => x.ID);
+		@Html.TextBoxFor(x => x.ID);
+	</div>
+	<div>
+		<label for="Name">Name:</label>
+		<input type="text" id="Name" name="Name" required />
+	</div>
+	
+	<div>
+		<button type="submit">Register</button>
+	</div>
+}
